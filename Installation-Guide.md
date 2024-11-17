@@ -3,6 +3,29 @@
 - **RSS-Origin is available on CKAN. It's recommended to install RSS-Origin using CKAN but reading "[Installation Guide](README.md#installation-guide)" is still required!**
 - **Statement: The orbital data, physical data, appearance, etc. of celestial bodies are not guaranteed to be completely consistent with reality.**
 
+### A quick summarize for several common questions and mistakes in installing and playing RSS-Origin: (subject to change)
+
+(1) For the capability of RSS-Origin and RSS-Reborn:
+- a. RSS-Origin CelestialsPack is fully compatible with RSS-Reborn.
+- b. RSS-Origin JSUNrings is compatible with current verison of RSS-Reborn. Ballisticfox will probably merge and modify the rings from RSS-Origin to RSS-Reborn later but I'm not sure as yet.
+- c. RSS-Origin GalaxyTex is compatible with RSS-Reborn.
+- d. RSS-Origin RSSTexture&TopoRevamp is mostly compatible with RSS-Reborn. But, same as RSS-Origin JSUNrings, Fox will probably merge some better textures from RSS-Origin to RSS-Reborn later.
+
+(2) For using RSS-Origin CelestialsPack with Principia:
+- a. Whether to use Principia or not mainly depends on personal preference. Principia makes irregular gravitational field possible, along with more accurate orbital mechanics and axial tilt. If you think those features aren't necessary to you, just ignore Principia.
+- b. Due to the limitation of Principia itself, you can add new celestials before you start a new save, and you can remove any number of them before you start a new save, but you cannot add/remove celestials to your old saves.
+
+(3) For using RSS-Origin CelestialsPack without Principia:
+- a. You can add/remove any number of new celestials at any time to any of your old saves or new saves.
+
+(4) For general gameplay of RSS-Origin
+- a. The game starts at 1951-01-01, so if you want to focus the two interstellar objects, you may need to warp to at least 50 years later in the game.
+- b. You can change the types of orbit color and celestial icon in GameData/RSSOrigin/RSSOriginSettings.cfg according to your own favor.
+
+(5) For other compatibilities
+- a. RSS-Origin CelestialsPack is compatible with [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn).
+- b. RSS-Origin CelestialsPack is compatible with [Kcalbeloh](https://github.com/jcyuan06/Kcalbeloh-System).
+
 # For _RSS-Origin CelestialsPack_
 
 **Since this is the major part of the mod, we will give you a detailed guide and note, and we hope that you can patiently read it through**
@@ -30,29 +53,6 @@ You can choose orbit line color and whether to use astrological symbols or not i
 - 3. After installing a large number of celestials without Principia, when you go to map view, the game will become laggy due to too much orbit lines rendered.
 - 4. The limitation of Principia, which is only constant angular frequency per object is possible, results in some moons that are tidally locked with planets being unable to effectively maintain tidal locking. After warping for a period of time, the moons will deviate from the correct orientation, which cannot be solved at present.
 - 5. There may be some bugs for unknown reasons when attempting to transfer between some small asteroids and their moons (passing through SOI). Switching to the tracking station and then switch back to the vessel can solve this problem.
-
-### A quick summarize for several common questions and mistakes in installing and playing RSS-Origin: (subject to change)
-
-(1) For the capability of RSS-Origin and RSS-Reborn:
-- a. RSS-Origin CelestialsPack is fully compatible with RSS-Reborn.
-- b. RSS-Origin JSUNrings is compatible with current verison of RSS-Reborn. Ballisticfox will probably merge and modify the rings from RSS-Origin to RSS-Reborn later but I'm not sure as yet.
-- c. RSS-Origin GalaxyTex is compatible with RSS-Reborn.
-- d. RSS-Origin RSSTexture&TopoRevamp is mostly compatible with RSS-Reborn. But, same as RSS-Origin JSUNrings, Fox will probably merge some better textures from RSS-Origin to RSS-Reborn later.
-
-(2) For using RSS-Origin CelestialsPack with Principia:
-- a. Whether to use Principia or not mainly depends on personal preference. Principia makes irregular gravitational field possible, along with more accurate orbital mechanics and axial tilt. If you think those features aren't necessary to you, just ignore Principia.
-- b. Due to the limitation of Principia itself, you can add new celestials before you start a new save, and you can remove any number of them before you start a new save, but you cannot add/remove celestials to your old saves.
-
-(3) For using RSS-Origin CelestialsPack without Principia:
-- a. You can add/remove any number of new celestials at any time to any of your old saves or new saves.
-
-(4) For general gameplay of RSS-Origin
-- a. The game starts at 1951-01-01, so if you want to focus the two interstellar objects, you may need to warp to at least 50 years later in the game.
-- b. You can change the types of orbit color and celestial icon in GameData/RSSOrigin/RSSOriginSettings.cfg according to your own favor.
-
-(5) For other compatibilities
-- a. RSS-Origin CelestialsPack is compatible with [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn).
-- b. RSS-Origin CelestialsPack is compatible with [Kcalbeloh](https://github.com/jcyuan06/Kcalbeloh-System).
 
 ### Dependencies and recommendations
 
