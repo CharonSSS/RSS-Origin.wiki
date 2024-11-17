@@ -118,6 +118,8 @@ It is the same as RSS-Textures.
 
 # For _RSS-Origin JSUNrings_
 
+### Dependencies and compatibilities:
+
 Dependency: [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*)
 
 Recommend: If you want realistic ring shadow, [Scatterer](http://forum.kerbalspaceprogram.com/index.php?/topic/103963-wip-scatterer-atmospheric-scattering) is needed.
@@ -133,11 +135,15 @@ Incompatibles: **_RSS-Origin JSUNrings_** should has the ability to overwrite ot
 2. Unzip **"_RSS-Origin JSUNrings.zip_"**，put the folder "RSSOrigin" into your Gamedata.
 3. Launch your game. Go to check if there're faint rings around Uranus. If yes, then you have installed the mod successfully.
 
+### You might wonder:
+
 **Why only Saturn's rings can be seen?**
 In order to restore the true appearance of the rings as much as possible, I selected the parameters on Wikipedia. I chose the standard optical depth of each part of the ring and converted them to opacity as the transparency of the ring textures. Although opacity and transparency are not exactly the same parameter (one representing optics and the other representing computer graphics), the results look very similar to the real situation.
 So from the perspective of back scattered view, if the exposure is not increased using TUFX or KS3P, the rings of Jupiter and Neptune are completely invisible, and only the ε ring of Uranus can be seen in the distance. If you are careful enough, you can see Uranus' other 9 thin main rings in backscattered view. Of course, the higher the exposure, the easier it is to see. All  rings are visible in forward scattered view (backlit/through sunlight).
 
 # For _RSS-Origin GalaxyTex_
+
+### Dependencies and compatibilities:
 
 Dependency: Only [TextureReplacer](https://forum.kerbalspaceprogram.com/index.php?/topic/96851-x) is needed
 
