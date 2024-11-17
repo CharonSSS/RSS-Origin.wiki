@@ -5,17 +5,17 @@
 
 ### A quick summarize for several common questions and mistakes in installing and playing RSS-Origin: (subject to change)
 
-(1) For the capability of RSS-Origin and RSS-Reborn:
+(1) For the capability of RSS-Origin and RSS-Reborn
 - a. RSS-Origin CelestialsPack is fully compatible with RSS-Reborn.
 - b. RSS-Origin JSUNrings is compatible with current verison of RSS-Reborn. Ballisticfox will probably merge and modify the rings from RSS-Origin to RSS-Reborn later but I'm not sure as yet.
 - c. RSS-Origin GalaxyTex is compatible with RSS-Reborn.
 - d. RSS-Origin RSSTexture&TopoRevamp is mostly compatible with RSS-Reborn. But, same as RSS-Origin JSUNrings, Fox will probably merge some better textures from RSS-Origin to RSS-Reborn later.
 
-(2) For using RSS-Origin CelestialsPack with Principia:
+(2) For using RSS-Origin CelestialsPack with Principia
 - a. Whether to use Principia or not mainly depends on personal preference. Principia makes irregular gravitational field possible, along with more accurate orbital mechanics and axial tilt. If you think those features aren't necessary to you, just ignore Principia.
 - b. Due to the limitation of Principia itself, you can add new celestials before you start a new save, and you can remove any number of them before you start a new save, but you cannot add/remove celestials to your old saves.
 
-(3) For using RSS-Origin CelestialsPack without Principia:
+(3) For using RSS-Origin CelestialsPack without Principia
 - a. You can add/remove any number of new celestials at any time to any of your old saves or new saves.
 
 (4) For general gameplay of RSS-Origin
@@ -25,6 +25,10 @@
 (5) For other compatibilities
 - a. RSS-Origin CelestialsPack is compatible with [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn).
 - b. RSS-Origin CelestialsPack is compatible with [Kcalbeloh](https://github.com/jcyuan06/Kcalbeloh-System).
+
+(6) For using RSS-Origin RSSTextures&TopoRevamp
+- a. Don't open your old saves after installing _RSS-Origin RSSTexture&TopoRevamp_ if you're playing with Principia!
+- b. The previous statement is false if you aren't using Principia.
 
 # For _RSS-Origin CelestialsPack_
 
@@ -47,7 +51,7 @@ If you want to install small moons in the rings of gas/ice giants and also want 
 
 You can choose orbit line color and whether to use astrological symbols or not in GameData/RSSOrigin/RSSOriginSettings.cfg
 
-### Known issues of this mod
+### Known issues of this RSS-Origin CelestialsPack
 - 1. Objects with smaller radii (<409m) may have rendering bugs. When viewed from a distance, the overall display will be black. When approaching, the texture will probably flicker, but it does not affect landing. Once approached, it will return to normal.
 - 2. After installing a large number of celestials with Principia, when the Plotting Frame Selection interface is fully expanded, the game will become extremely laggy. Reducing the number of expanded celestials or closing the interface can solve this problem.
 - 3. After installing a large number of celestials without Principia, when you go to map view, the game will become laggy due to too much orbit lines rendered.
@@ -79,7 +83,7 @@ Other expansion packs for RSS.
 
 ### Download & installation instruction
 
-**Option #1: Using CKAN.**
+**Option #1: Using CKAN.** (recommended)
 
 **Option #2: Manually install**
 1. Go to the release page of this repository, download **"_RSS-Origin CelestialsPack Core.zip_"**.
@@ -104,7 +108,7 @@ It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, C
 
 ### Download & installation instruction
 
-**Option #1: Using CKAN**
+**Option #1: Using CKAN** (recommended)
 
 **Option #2: Manually install**
 1. Go to the release page of this repository, download **"_RSS-Origin RSSTexture&TopoRevamp Configs.zip_"**.
@@ -128,7 +132,7 @@ Incompatibles: **_RSS-Origin JSUNrings_** should has the ability to overwrite ot
 
 ### Download & installation instruction
 
-**Option #1: Using CKAN**
+**Option #1: Using CKAN** (recommended)
 
 **Option #2: Manually install**
 1. Go to the release page of this repository, download **"_RSS-Origin JSUNrings.zip_"**.
@@ -151,7 +155,7 @@ Incompatibles: **_RSS-Origin GalaxyTex_** should has the ability to overwrite ot
 
 ### Download & installation instruction
 
-**Option #1: Using CKAN**
+**Option #1: Using CKAN** (recommended)
 
 **Option #2: Manually install**
 1. Go to the release page of this repository, choose a resolution you desired, download **"_RSS-Origin GalaxyTex(xx)k.zip_"**.
