@@ -19,7 +19,7 @@
 - a. You can add/remove any number of new celestials at any time to any of your old saves or new saves.
 
 (4) For general gameplay of RSS-Origin
-- a. The game starts at 1951-01-01, so if you want to focus the two interstellar objects, you may need to warp to at least 50 years later in the game.
+- a. The game starts at 1951-01-01, so if you want to focus on the two interstellar objects, you may need to warp to at least 50 years later in the game.
 - b. You can change the types of orbit color and celestial icon in GameData/RSSOrigin/RSSOriginSettings.cfg according to your own favor.
 
 (5) For other compatibilities
