@@ -20,9 +20,10 @@ Me and my team are doing our best to ensure that every celestial body visited by
 
 Textures in this pack do not exceed 8k. Larger bodies uses 4k textures or lower, smaller bodies uses 2k or lower.
 
---- Again, [Principia](https://forum.kerbalspaceprogram.com/topic/162200-*) is highly recommended to play with ---
+### Can I play it with RP-1 (Legacy)?
+Sure! Each celestial body in RSSOCP has biome and science point. But RP-1 has not been adapted, the mission center does not have a contract for corresponding celestial bodies, and the revenue of different scientific instrument may also be affected.
 
-And please be sure to read "[Installation Guide](README.md#installation-guide)" before installation!
+And please be sure to read "[Installation Guide](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide)" before installation!
 
 ### Brief view of current RSS-Origin's Solar System.
 
@@ -46,7 +47,7 @@ And please be sure to read "[Installation Guide](README.md#installation-guide)" 
 
 **_RSS-Origin RSSTexture&TopoRevamp_** is an overhaul to some of the RSS celestials. I've done a widely search for information and figure out some of the RSS celestials are using wrong and misaligned surface textures ,topograhy maps, false or enhanced color images. So this mod's purpose is to fix those issues, fixing texture alignment flip or rotation, and make them displayed in natural color. Different texture resolutions are provided (4k, 8k and 16k).
 
-Don't forget to read "[Installation Guide](README.md#installation-guide)" before installation!
+Don't forget to read "[Installation Guide](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide)" before installation!
 
 ### Family portraits of all revamped objects. (standardized albedo) (not to scale)
 
@@ -71,7 +72,7 @@ Don't forget to read "[Installation Guide](README.md#installation-guide)" before
 ### Portrait of the magnificent rings
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-JSUNR.png)
 
-Once again, don't forget to read "[Installation Guide](README.md#installation-guide)" before installation!
+Once again, don't forget to read "[Installation Guide](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide)" before installation!
 
 ***
 
