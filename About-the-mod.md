@@ -14,7 +14,7 @@ Like the title, **this mod is basically an expansion for "[Real Solar System](ht
 
 # More details about RSS-Origin
 
-## _RSS-Origin CelestialsPack_
+- ## _RSS-Origin CelestialsPack_
 
 **_RSS-Origin CelestialsPack_** is originally made for playing in Principia. Many of its unique features can only be displayed in Principia, like **irregular gravitational field of irregular "potatoes"**, **binary/trinary systems**, **orbital mechanics of trojans and co-orbitals**, **small objects swinging by major planet changing its orbit**, etc. **So it is highly recommended to play the mod in Principia.** You can play without Principia though, but I bet you won't get the best experience, especially when conducting interplanetary missions.
 
