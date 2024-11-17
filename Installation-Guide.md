@@ -103,8 +103,10 @@ If you can run RSS (or RSS+Principia) on your device, you can run this mod. But 
 ### Dependencies and compatibilities:
 This mod is compatible with [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*), [RSS-Reborn](https://github.com/RSS-Reborn) and [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn). So the dependency is RSS, or RSS-Reborn, or KSRSS (KSRSS-Reborn).
 
-Incompatibles:
 It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
+
+Incompatibles:
+If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kopernicus textures of the gas planets by default, therefore you can't see the new textures for gas planets added by RSS-Origin RSSTexture&TopoRevamp. You can configure which texture you want to see in GameData/RSSOrigin/RSSOriginSettings.cfg
 
 ### Download & installation instruction
 
