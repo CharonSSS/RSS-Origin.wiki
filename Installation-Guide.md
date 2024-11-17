@@ -1,4 +1,4 @@
-# Pre installation notes
+- # Pre installation notes
 
 - **RSS-Origin is available on CKAN. It's recommended to install RSS-Origin using CKAN but reading "[Installation Guide](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide)" is still required!**
 - **Statement: The orbital data, physical data, appearance, etc. of celestial bodies are not guaranteed to be completely consistent with reality.**
@@ -26,11 +26,11 @@
 - a. RSS-Origin CelestialsPack is compatible with [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn).
 - b. RSS-Origin CelestialsPack is compatible with [Kcalbeloh](https://github.com/jcyuan06/Kcalbeloh-System).
 
-# For _RSS-Origin CelestialsPack_
+- # For _RSS-Origin CelestialsPack_
 
 **Since this is the major part of the mod, we will give you a detailed guide and note, and we hope that you can patiently read it through**
 
-### Things you should know:
+- ### Things you should know:
 
 Since this mod adds 198 extra celestial bodies to your game by default, along with 33 celestial bodies from RSS, for a total of 231, **this will cause your game to lag during acceleration and slow scene switching**. Given this situation, the folder structure of this mod is: each celestial or celestial system is placed in a separate folder, and you can add or remove celestial folders according to your own needs to ensure the smoothness of your gameplay.
 
@@ -38,7 +38,7 @@ We strongly **do not recommend** installing all celestials at once. (except for 
 
 It is highly recommended **not to** install all celestials while you are ready to conduct interplanetary missions! We suggest retaining only the celestial(s) required for the mission and removing the remainings.
 
-### Specific operations for adding/removing celestial bodies:
+- ### Specific operations for adding/removing celestial bodies:
 Go to RSSOrigin in gamedata, search for celestial folders you need or don't need.
 Move the unwanted celestial folders out of GameData. (! Please remember the location of the celestial folder before moving it out! If you forget, you can go to check "[List of added celestials](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/Celestial%20bodies%20added%20in%20RSS-Origin%20up-coming%20initial%20release.png)" for the location of the celestial folder)
 If you need a certain celestial or celestial system, you can place it back in the corresponding position within GameData/RSSOrigin.
@@ -47,14 +47,14 @@ If you want to install small moons in the rings of gas/ice giants and also want 
 
 You can choose orbit line color and whether to use astrological symbols or not in GameData/RSSOrigin/RSSOriginSettings.cfg
 
-### Known issues of this mod
+- ### Known issues of this mod
 - 1. Objects with smaller radii (<409m) may have rendering bugs. When viewed from a distance, the overall display will be black. When approaching, the texture will probably flicker, but it does not affect landing. Once approached, it will return to normal.
 - 2. After installing a large number of celestials with Principia, when the Plotting Frame Selection interface is fully expanded, the game will become extremely laggy. Reducing the number of expanded celestials or closing the interface can solve this problem.
 - 3. After installing a large number of celestials without Principia, when you go to map view, the game will become laggy due to too much orbit lines rendered.
 - 4. The limitation of Principia, which is only constant angular frequency per object is possible, results in some moons that are tidally locked with planets being unable to effectively maintain tidal locking. After warping for a period of time, the moons will deviate from the correct orientation, which cannot be solved at present.
 - 5. There may be some bugs for unknown reasons when attempting to transfer between some small asteroids and their moons (passing through SOI). Switching to the tracking station and then switch back to the vessel can solve this problem.
 
-### Dependencies and recommendations
+- ### Dependencies and recommendations
 
 - [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
 - [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.CelestialsPack.Core.zip so you needn't to download it seperately.
@@ -77,7 +77,7 @@ Recommend:
 Incompatibles:
 Other expansion packs for RSS.
 
-### Download & installation instruction
+- ### Download & installation instruction
 
 **Option #1: Using CKAN.**
 
@@ -89,20 +89,20 @@ Other expansion packs for RSS.
 5. If you are playing **without** Principia, launch your game and continue your saves.
 6. If you are playing **with** Principia, launch your game and create a new save to play. (Don't open your old saves, or your game will crash or your save will be broken!)
 
-### Hardward requirements
+- ### Hardward requirements
 If you can run RSS (or RSS+Principia) on your device, you can run this mod. But notice, more celestials added to your game means better device you should have.
 
-# For _RSS-Origin RSSTexture&TopoRevamp_
+- # For _RSS-Origin RSSTexture&TopoRevamp_
 
 **Don't open your old saves after installing _RSS-Origin RSSTexture&TopoRevamp_ if you're playing with Principia! The previous statement is false if you aren't using Principia.**
 
-### Dependencies and compatibilities:
+- ### Dependencies and compatibilities:
 This mod is compatible with [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*), [RSS-Reborn](https://github.com/RSS-Reborn) and [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn). So the dependency is RSS, or RSS-Reborn, or KSRSS (KSRSS-Reborn).
 
 Incompatibles:
 It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
 
-### Download & installation instruction
+- ### Download & installation instruction
 
 **Option #1: Using CKAN**
 
@@ -113,12 +113,12 @@ It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, C
 4. Unzip **"_RSS-Origin RSSTexture&TopoRevamp Textures(xx)k.zip_"**，put the folder "RSSOrigin" into your Gamedata.
 5. Launch your game.
 
-### Hardward requirements
+- ### Hardward requirements
 It is the same as RSS-Textures.
 
 # For _RSS-Origin JSUNrings_
 
-### Dependencies and compatibilities:
+- ### Dependencies and compatibilities:
 
 Dependency: [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*)
 
@@ -126,7 +126,7 @@ Recommend: If you want realistic ring shadow, [Scatterer](http://forum.kerbalspa
 
 Incompatibles: **_RSS-Origin JSUNrings_** should has the ability to overwrite other ring configs in most cases. If it doesn't, feel free to contact me.
 
-### Download & installation instruction
+- ### Download & installation instruction
 
 **Option #1: Using CKAN**
 
@@ -135,7 +135,7 @@ Incompatibles: **_RSS-Origin JSUNrings_** should has the ability to overwrite ot
 2. Unzip **"_RSS-Origin JSUNrings.zip_"**，put the folder "RSSOrigin" into your Gamedata.
 3. Launch your game. Go to check if there're faint rings around Uranus. If yes, then you have installed the mod successfully.
 
-### You might wonder:
+- ### You might wonder:
 
 **Why only Saturn's rings can be seen?**
 In order to restore the true appearance of the rings as much as possible, I selected the parameters on Wikipedia. I chose the standard optical depth of each part of the ring and converted them to opacity as the transparency of the ring textures. Although opacity and transparency are not exactly the same parameter (one representing optics and the other representing computer graphics), the results look very similar to the real situation.
@@ -143,13 +143,13 @@ So from the perspective of back scattered view, if the exposure is not increased
 
 # For _RSS-Origin GalaxyTex_
 
-### Dependencies and compatibilities:
+- ### Dependencies and compatibilities:
 
 Dependency: Only [TextureReplacer](https://forum.kerbalspaceprogram.com/index.php?/topic/96851-x) is needed
 
 Incompatibles: **_RSS-Origin GalaxyTex_** should has the ability to overwrite other skybox configs in most cases. If it doesn't, feel free to contact me.
 
-### Download & installation instruction
+- ### Download & installation instruction
 
 **Option #1: Using CKAN**
 
