@@ -1,6 +1,6 @@
 # Pre installation notes
 
-- **RSS-Origin is available on CKAN. It's recommended to install RSS-Origin using CKAN but reading "[Installation Guide](README.md#installation-guide)" is still required!**
+- **RSS-Origin is available on CKAN. It's recommended to install RSS-Origin using CKAN but reading "[Installation Guide](https://github.com/CharonSSS/RSS-Origin/wiki/Installation-Guide)" is still required!**
 - **Statement: The orbital data, physical data, appearance, etc. of celestial bodies are not guaranteed to be completely consistent with reality.**
 
 ### A quick summarize for several common questions and mistakes in installing and playing RSS-Origin: (subject to change)
