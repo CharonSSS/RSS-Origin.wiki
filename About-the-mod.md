@@ -12,9 +12,7 @@ Like the title, **this mod is basically an expansion for "[Real Solar System](ht
 
 ***
 
-# More details about RSS-Origin
-
-## _RSS-Origin CelestialsPack_
+# _RSS-Origin CelestialsPack_
 
 **_RSS-Origin CelestialsPack_** is originally made for playing in Principia. Many of its unique features can only be displayed in Principia, like **irregular gravitational field of irregular "potatoes"**, **binary/trinary systems**, **orbital mechanics of trojans and co-orbitals**, **small objects swinging by major planet changing its orbit**, etc. **So it is highly recommended to play the mod in Principia.** You can play without Principia though, but I bet you won't get the best experience, especially when conducting interplanetary missions.
 
@@ -44,7 +42,7 @@ And please be sure to read "[Installation Guide](README.md#installation-guide)" 
 
 ***
 
-## _RSS-Origin RSSTexture&TopoRevamp_
+# _RSS-Origin RSSTexture&TopoRevamp_
 
 **_RSS-Origin RSSTexture&TopoRevamp_** is an overhaul to some of the RSS celestials. I've done a widely search for information and figure out some of the RSS celestials are using wrong and misaligned surface textures ,topograhy maps, false or enhanced color images. So this mod's purpose is to fix those issues, fixing texture alignment flip or rotation, and make them displayed in natural color. Different texture resolutions are provided (4k, 8k and 16k).
 
@@ -62,7 +60,7 @@ Don't forget to read "[Installation Guide](README.md#installation-guide)" before
 
 ***
 
-## _RSS-Origin JSUNrings_
+# _RSS-Origin JSUNrings_
 
 **_RSS-Origin JSUNrings_** adds realistic rings to Jupiter, Saturn, Uranus and Neptune:
 - Jupiter: Halo ring, Main ring, Amalthea gossamer ring, Thebe gossamer ring.
@@ -77,7 +75,7 @@ Once again, don't forget to read "[Installation Guide](README.md#installation-gu
 
 ***
 
-## _RSS-Origin GalaxyTex_
+# _RSS-Origin GalaxyTex_
 
 **_RSS-Origin GalaxyTex_** replaces your skybox with a fairly good Milky Way background in correct orientation. 4 resolutions are provided (8k, 16k, 32k, 64k). Source [https://svs.gsfc.nasa.gov/4851](https://svs.gsfc.nasa.gov/4851).
 
