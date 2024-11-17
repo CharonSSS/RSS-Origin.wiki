@@ -26,19 +26,19 @@ Textures in this pack do not exceed 8k. Larger bodies uses 4k textures or lower,
 
 And please be sure to read "[Installation Guide](README.md#installation-guide)" before installation!
 
-**A brief view of current RSS-Origin's Solar System.**
+### Brief view of current RSS-Origin's Solar System.
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-SolarSystemView.png)
 
-**A brief view of current RSS-Origin's Gas&Ice Giants' Systems.**
+### Brief view of current RSS-Origin's Gas&Ice Giants' Systems.
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-GGSystemView.png)
 
-**A list of exceptional celestials added in current release of _RSS-Origin CelestialsPack_. (standardized albedo) (not to scale)**
+### List of exceptional celestials added in current release of _RSS-Origin CelestialsPack_. (standardized albedo) (not to scale)
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-LOECA.png)
 
-**And here is a list about all the celestials added and planning to add.**
+### List about all the celestials added and planning to add.
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/Celestial%20bodies%20added%20in%20RSS-Origin.png)
 
@@ -50,17 +50,15 @@ And please be sure to read "[Installation Guide](README.md#installation-guide)" 
 
 Don't forget to read "[Installation Guide](README.md#installation-guide)" before installation!
 
-**The picture below is family portraits of all revamped objects. (standardized albedo) (not to scale)**
+### Family portraits of all revamped objects. (standardized albedo) (not to scale)
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-RSSTTR.png)
 
 **Note: The Jupiter texture above is derived from RSS-Reborn by [@ballisticfox](https://github.com/ballisticfox), kindly used with his permission. RSS-Reborn is basically a totally remake of RSS, with the highest quality texture, terrain and visual enhancement ever (64k Earth, Moon, Mars, etc.). See [RSS-Reborn](https://www.patreon.com/ballisticfox/posts) for more detail.**
 
-**And here is a list of all the objects been revamped. (only maximum resolution listed)**
+### List of all the objects been revamped. (only maximum resolution listed)
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/list%20of%20revamped%20objects%2016k.png)
-
-**RSS-Origin GasGiantShapeCorrection is NOT included in current release.**
 
 ***
 
