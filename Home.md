@@ -1,6 +1,8 @@
-# Welcome to the RSS-Origin wiki!
-### Here hosts all the information about RSS-Origin.
-### Check out the sidebar for what you want to know about RSS-Origin!
+**Welcome to the RSS-Origin wiki!**
+
+**Here hosts all the information about RSS-Origin.**
+
+**Check out the sidebar for what you want to know about RSS-Origin!**
 ***
 # (WIP) _***RSS-Origin - Exclusive add-ons with hundreds of asteroids, comets, moons and overhauls for RSS***_
 
