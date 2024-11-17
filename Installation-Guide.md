@@ -1,4 +1,4 @@
-# Pre installation instructions
+# Pre installation notes
 
 - **RSS-Origin is available on CKAN. It's recommended to install RSS-Origin using CKAN but reading "[Installation Guide](README.md#installation-guide)" is still required!**
 - **Statement: The orbital data, physical data, appearance, etc. of celestial bodies are not guaranteed to be completely consistent with reality.**
