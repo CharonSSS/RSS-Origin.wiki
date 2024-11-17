@@ -4,7 +4,7 @@
 
 **Check out the sidebar for what you want to know about RSS-Origin!**
 
-## Here is also a [Chinese Wiki of RSS-Origin by KEKKJ](https://kekkj123.github.io/posts/KSP/4/) for Chinese users.
+## There is also a [Chinese Wiki of RSS-Origin by KEKKJ](https://kekkj123.github.io/posts/KSP/4/) for Chinese users.
 
 ***
 
