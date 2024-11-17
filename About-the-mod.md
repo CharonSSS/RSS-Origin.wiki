@@ -70,6 +70,7 @@ Don't forget to read "[Installation Guide](README.md#installation-guide)" before
 - Uranus: Narrow main rings (6, 5, 4, α, β, η, γ, δ, ε), Dusty rings (1986U2R/ζ, λ), Outer rings (ν, μ).
 - Neptune: Galle ring, Le Verrier ring, Lassell ring, Adams ring and arcs.
 
+### Portrait of the magnificent rings
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-JSUNR.png)
 
 Once again, don't forget to read "[Installation Guide](README.md#installation-guide)" before installation!
@@ -80,7 +81,8 @@ Once again, don't forget to read "[Installation Guide](README.md#installation-gu
 
 **_RSS-Origin GalaxyTex_** replaces your skybox with a fairly good Milky Way background in correct orientation. 4 resolutions are provided (8k, 16k, 32k, 64k). Source [https://svs.gsfc.nasa.gov/4851](https://svs.gsfc.nasa.gov/4851).
 
-**Here are some screenshots of GalaxyTex64k taken by Alice Christina. See [Gallery](https://github.com/CharonSSS/RSS-Origin/tree/main/assets/GalaxyTex%20screenshots%20taken%20by%20Alice%20Christina) for more.**
+### Screenshots of GalaxyTex64k taken by Alice Christina.
+**See [Gallery](https://github.com/CharonSSS/RSS-Origin/tree/main/assets/GalaxyTex%20screenshots%20taken%20by%20Alice%20Christina) for more.**
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/GalaxyTex%20screenshots%20taken%20by%20Alice%20Christina/screenshot655.png)
 
