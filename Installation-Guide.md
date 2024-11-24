@@ -36,7 +36,7 @@
 
 ### Things you should know:
 
-Since this mod adds 198 extra celestial bodies to your game by default, along with 33 celestial bodies from RSS, for a total of 231, **this will cause your game to lag during acceleration and slow scene switching**. Given this situation, the folder structure of this mod is: each celestial or celestial system is placed in a separate folder, and you can add or remove celestial folders according to your own needs to ensure the smoothness of your gameplay.
+Since this mod adds 200 extra celestial bodies to your game by default, along with 33 celestial bodies from RSS, for a total of 233, **this will cause your game to lag during acceleration and slow scene switching**. Given this situation, the folder structure of this mod is: each celestial or celestial system is placed in a separate folder, and you can add or remove celestial folders according to your own needs to ensure the smoothness of your gameplay.
 
 We strongly **do not recommend** installing all celestials at once. (except for viewing scenery or searching for your target(s))
 
