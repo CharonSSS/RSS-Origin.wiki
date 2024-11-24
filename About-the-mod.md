@@ -2,7 +2,7 @@
 
 Like the title, **this mod is basically an expansion for "[Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*)"**, and currently it includes following parts:
 
-- **_[RSS-Origin CelestialsPack](https://github.com/CharonSSS/RSS-Origin/wiki/About-the-mod#rss-origin-celestialspack)_**, the major part of this mod, which adds plenty of asteroids, asteroid moons, comets, moons of gas/ice giants, dwarf planets, dwarf planet moons, and interstellar objects into real solar system, currently 198 in total. (dozens more in the future)
+- **_[RSS-Origin CelestialsPack](https://github.com/CharonSSS/RSS-Origin/wiki/About-the-mod#rss-origin-celestialspack)_**, the major part of this mod, which adds plenty of asteroids, asteroid moons, comets, moons of gas/ice giants, dwarf planets, dwarf planet moons, and interstellar objects into real solar system, currently 200 in total. (dozens more in the future)
 
 - **_[RSS-Origin RSSTexture&TopoRevamp](https://github.com/CharonSSS/RSS-Origin/wiki/About-the-mod/#rss-origin-rsstexturetoporevamp)_**, which overhauls some RSS celestials with more accurate, more realistic and higher res textures and topography, since some of original RSS textures are unrealistic in color, topo and other stuff.
 
