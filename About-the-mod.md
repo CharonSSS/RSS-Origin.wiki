@@ -106,16 +106,16 @@ Once again, don't forget to read "[Installation Guide](https://github.com/Charon
 - ...
 
 ## Credits:
-### Author: **Charon_S (me)**
+**Author: Charon_S (me)**
 
-### Main Contributors: (Ranked in alphabetical order without distinction of the extent of contribution)
+**Main Contributors:** (Ranked in alphabetical order without distinction of the extent of contribution)
 	himīśā
  	Kerbinator Fras
 	NewoEther
 	Proxima-b
  	Qazerowl
 
-### Special Contributors: (Ranked in alphabetical order without distinction of the extent of contribution)
+**Special Contributors:** (Ranked in alphabetical order without distinction of the extent of contribution)
 	Alice Christina
 	ballisticfox
 	caps lock
@@ -126,12 +126,12 @@ Once again, don't forget to read "[Installation Guide](https://github.com/Charon
 	游荡云雀
 	YWMKerman
 
-### Acknowledgement：
+**Acknowledgement:**
 	All members mentioned above
 	All members of closed-beta team
 	All members who have provided suggestions and comments on this mod
 
-### Apologize to:
+**Apologize to:**
 	All members who have made noteworthy contributions to this mod but are not listed above
 
 For more information about credits, contributions and acknowledgements, see [CREDIT.md](https://github.com/CharonSSS/RSS-Origin/blob/main/CREDIT.md)
