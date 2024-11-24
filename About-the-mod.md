@@ -105,33 +105,5 @@ Once again, don't forget to read "[Installation Guide](https://github.com/Charon
 - more parallax support
 - ...
 
-## Credits:
-**Author: Charon_S (me)**
-
-**Main Contributors:** (Ranked in alphabetical order without distinction of the extent of contribution)
-	himīśā
- 	Kerbinator Fras
-	NewoEther
-	Proxima-b
- 	Qazerowl
-
-**Special Contributors:** (Ranked in alphabetical order without distinction of the extent of contribution)
-	Alice Christina
-	ballisticfox
-	caps lock
-	KEKKJ
- 	Lekword
-	猫猫是我心头好
-	R-T-B
-	游荡云雀
-	YWMKerman
-
-**Acknowledgement:**
-	All members mentioned above
-	All members of closed-beta team
-	All members who have provided suggestions and comments on this mod
-
-**Apologize to:**
-	All members who have made noteworthy contributions to this mod but are not listed above
-
-For more information about credits, contributions and acknowledgements, see [CREDIT.md](https://github.com/CharonSSS/RSS-Origin/blob/main/CREDIT.md)
+## Credits, Contributions and Acknowledgements:
+See [CREDIT.md](https://github.com/CharonSSS/RSS-Origin/blob/main/CREDIT.md)
