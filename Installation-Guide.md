@@ -20,7 +20,7 @@
 
 (4) For general gameplay of RSS-Origin
 - a. The game starts at 1951-01-01, so if you want to focus on the two interstellar objects, you may need to warp to at least 50 years later in the game.
-- b. You can change the types of orbit color and celestial icon in GameData/RSSOrigin/RSSOriginSettings.cfg according to your own favor.
+- b. You can change the types of orbit color and celestial icon in `GameData/RSSOrigin/RSSOriginSettings.cfg` according to your own favor.
 
 (5) For other compatibilities
 - a. RSS-Origin CelestialsPack is compatible with [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn).
@@ -49,7 +49,7 @@ If you need a certain celestial or celestial system, you can place it back in th
 
 If you want to install small moons in the rings of gas/ice giants and also want to add rings to gas/ice giants, it is recommended to use "**_[RSS-Origin JSUNrings](https://github.com/CharonSSS/RSS-Origin/wiki/About-the-mod#rss-origin-jsunrings)_**". This ring pack is matched with RSS-Origin, and the positions of the small moons and rings are adjusted according to reality. If this ring pack is not used, the small moons may drift elsewhere, which will look weird at least visually - they may get out of the gap which they should be in, for example.
 
-You can choose orbit line color and whether to use astrological symbols or not in GameData/RSSOrigin/RSSOriginSettings.cfg
+You can choose orbit line color and whether to use astrological symbols or not in `GameData/RSSOrigin/RSSOriginSettings.cfg`
 
 ### Known issues of this RSS-Origin CelestialsPack
 - 1. Objects with smaller radii (<409m) may have rendering bugs. When viewed from a distance, the overall display will be black. When approaching, the texture will probably flicker, but it does not affect landing. Once approached, it will return to normal.
@@ -106,7 +106,7 @@ This mod is compatible with [Real Solar System](https://forum.kerbalspaceprogram
 It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
 
 Incompatibles:
-If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kopernicus textures of the gas planets by default, therefore you can't see the new textures for gas planets added by RSS-Origin RSSTexture&TopoRevamp. You can configure which texture you want to see in GameData/RSSOrigin/RSSOriginSettings.cfg
+If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kopernicus textures of the gas planets by default, therefore you can't see the new textures for gas planets added by RSS-Origin RSSTexture&TopoRevamp. You can configure which texture you want to see in `GameData/RSSOrigin/RSSOriginSettings.cfg`
 
 ### Download & installation instruction
 
