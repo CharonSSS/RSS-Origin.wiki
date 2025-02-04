@@ -60,6 +60,7 @@ You can choose orbit line color and whether to use astrological symbols or not i
 
 ### Dependencies and recommendations
 
+- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.0.0)
 - [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
 - [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
 - [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
