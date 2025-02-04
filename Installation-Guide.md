@@ -61,7 +61,8 @@ You can choose orbit line color and whether to use astrological symbols or not i
 ### Dependencies and recommendations
 
 - [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
-- [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.CelestialsPack.Core.zip so you needn't to download it seperately.
+- [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
+- [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
 
 (In case you are new to KSP, dependencies of RSS are: [Module Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*), [Kopernicus](https://forum.kerbalspaceprogram.com/index.php?/topic/200143-*), [RSS-Textures](https://forum.kerbalspaceprogram.com/index.php?/topic/177216-*), [KSP Community Fixes](https://forum.kerbalspaceprogram.com/index.php?/topic/204002-*))
 
@@ -86,9 +87,9 @@ Other expansion packs for RSS.
 **Option #1: Using CKAN.** (recommended)
 
 **Option #2: Manually install**
-1. Go to the release page of this repository, download **"_RSS-Origin CelestialsPack Core.zip_"**.
+1. Go to the release page of this repository, download **"_RSS-Origin Core.zip_"**.
 2. Go to the release page of this repository, choose the celestial(s) you desired, download it.
-3. Unzip **"_RSS-Origin CelestialsPack Core.zip_"**. Put the folder "RSSOrigin" and "000_NiakoUtils" into your Gamedata.
+3. Unzip **"_RSS-Origin Core.zip_"**. Put the folder "RSSOrigin", "000_NiakoUtils" and "AdvancedPQSTools" into your Gamedata.
 4. Unzip the **_celestial pack(s).zip_**. Put the folder(s) "RSSOrigin" into your Gamedata.
 5. If you are playing **without** Principia, launch your game and continue your saves.
 6. If you are playing **with** Principia, launch your game and create a new save to play. (Don't open your old saves, or your game will crash or your save will be broken!)
@@ -100,7 +101,14 @@ If you can run RSS (or RSS+Principia) on your device, you can run this mod. But 
 
 **Don't open your old saves after installing _RSS-Origin RSSTexture&TopoRevamp_ if you're playing with Principia! The previous statement is false if you aren't using Principia.**
 
-### Dependencies and compatibilities:
+### Dependencies:
+- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.0.0)
+- [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
+- [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.RSSTexture.TopoRevamp.Configs.zip so you needn't to download it seperately.
+- [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools). This mod is bundled in RSS-Origin.RSSTexture.TopoRevamp.Configs.zip so you needn't to download it seperately.
+- [VertexColorMapEmissive](https://github.com/jamespglaze/VertexColorMapEmissive). This mod is bundled in RSS-Origin.RSSTexture.TopoRevamp.Configs.zip so you needn't to download it seperately.
+
+### Compatibilities:
 This mod is compatible with [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*), [RSS-Reborn](https://github.com/RSS-Reborn) and [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn). So the dependency is RSS, or RSS-Reborn, or KSRSS (KSRSS-Reborn).
 
 It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
@@ -113,11 +121,13 @@ If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kop
 **Option #1: Using CKAN** (recommended)
 
 **Option #2: Manually install**
-1. Go to the release page of this repository, download **"_RSS-Origin RSSTexture&TopoRevamp Configs.zip_"**.
-2. Go to the release page of this repository, choose a resolution you desired, download it.
-3. Unzip **"_RSS-Origin RSSTexture&TopoRevamp Configs.zip_"**，put the folder "RSSOrigin" into your Gamedata.
-4. Unzip **"_RSS-Origin RSSTexture&TopoRevamp Textures(xx)k.zip_"**，put the folder "RSSOrigin" into your Gamedata.
-5. Launch your game.
+1. Go to the release page of this repository, download **"_RSS-Origin Core.zip_"**.
+2. Go to the release page of this repository, download **"_RSS-Origin RSSTexture&TopoRevamp Configs.zip_"**.
+3. Go to the release page of this repository, choose a resolution you desired, download it.
+4. Unzip **"_RSS-Origin Core.zip_"**，put the folder "RSSOrigin" into your Gamedata.
+5. Unzip **"_RSS-Origin RSSTexture&TopoRevamp Configs.zip_"**，put the folder "RSSOrigin", "000_NiakoUtils", "001_DuckweedUtils" and "AdvancedPQSTools" into your Gamedata.
+6. Unzip **"_RSS-Origin RSSTexture&TopoRevamp Textures(xx)k.zip_"**，put the folder "RSSOrigin" into your Gamedata.
+7. Launch your game.
 
 ### Hardward requirements
 It is the same as RSS-Textures.
