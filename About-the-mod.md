@@ -53,11 +53,17 @@ Don't forget to read "[Installation Guide](https://github.com/CharonSSS/RSS-Orig
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/RSSO-RSSTTR.png)
 
-**Note: The Jupiter texture above is derived from RSS-Reborn by [@ballisticfox](https://github.com/ballisticfox), kindly used with his permission. RSS-Reborn is basically a totally remake of RSS, with the highest quality texture, terrain and visual enhancement ever (64k Earth, Moon, Mars, etc.). See [RSS-Reborn](https://www.patreon.com/ballisticfox/posts) for more detail.**
+**Note: Some of the textures above are derived from or inspired by RSS-Reborn by [@ballisticfox](https://github.com/ballisticfox), kindly used with his permission. RSS-Reborn is basically a totally remake of RSS, with the highest quality texture, terrain and visual enhancement ever (64k Earth, Moon, Mars, etc.). See [RSS-Reborn](https://www.patreon.com/ballisticfox/posts) for more detail.**
 
 ### List of all the objects been revamped. (only maximum resolution listed)
 
 ![A](https://github.com/CharonSSS/RSS-Origin/blob/main/assets/list%20of%20revamped%20objects%2016k.png)
+
+### _RSS-Origin GasPlanetsShapeCorrection_
+
+This is a part of **_RSS-Origin RSSTexture&TopoRevamp_**, which replaces the original regular spheroid shape of Jupiter, Saturn, Uranus and Neptune by a real, ellipsoidal shape, alongside with their textures reprojected to fit their oblateness. **There is a setting in RSSOriginSettings.cfg which allows you to choose which planet you want for a ellipsoidal shape.**
+
+**Note: Some people may not be clear about it, that KSP's atmosphere can only be spheroidal-shaped, so does scatterer. So in one word, this part of RSS-Origin will break gas planets' atmosphere and possibly scatterer (the game won't be broken), so use it at your own risk if you want to go deep into gas planets' atmosphere. This part is intended to get a more realistic look of gas planets outside their atmosphere, so I recommend to disable the ellipsoidal shape when you're going to enter the atmosphere of gas planets.**
 
 ***
 
