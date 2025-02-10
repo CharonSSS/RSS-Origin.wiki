@@ -140,7 +140,7 @@ This is a part of **_RSS-Origin RSSTexture&TopoRevamp_**, which replaces the ori
 **Note: Some people may not be clear about it, that KSP's atmosphere can only be spheroidal-shaped, so does scatterer. So in one word, this part of RSS-Origin will break gas planets' atmosphere and possibly scatterer (the game won't be broken), so use it at your own risk if you want to go deep into gas planets' atmosphere. This part is intended to get a more realistic look of gas planets outside their atmosphere, so I recommend to disable the ellipsoidal shape when you're going to enter the atmosphere of gas planets.**
 
 #### Dependencies and Compatibilities:
-Same as RSS-Origin RSSTexture&TopoRevamp.
+It **DOES NOT** compatible with KSRSS. Other than that is the same as RSS-Origin RSSTexture&TopoRevamp.
 #### Download & installation instruction:
 **CKAN is not provided, manually install only**
 1. Go to the release page of this repository, download **"_RSS-Origin Core.zip_"**.
