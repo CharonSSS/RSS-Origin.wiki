@@ -60,7 +60,7 @@ You can choose orbit line color and whether to use astrological symbols or not i
 
 ### Dependencies and recommendations
 
-- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.0.0)
+- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.1.0)
 - [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
 - [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
 - [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools). This mod is bundled in RSS-Origin.Core.zip so you needn't to download it seperately.
@@ -103,7 +103,7 @@ If you can run RSS (or RSS+Principia) on your device, you can run this mod. But 
 **Don't open your old saves after installing _RSS-Origin RSSTexture&TopoRevamp_ if you're playing with Principia! The previous statement is false if you aren't using Principia.**
 
 ### Dependencies:
-- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.0.0)
+- [RSS-Origin Core Pack](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.1.0)
 - [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*) and all dependencies of it (of course).
 - [Niako's Kopernicus Utilities (Smoother Heightmaps)](https://forum.kerbalspaceprogram.com/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/). This mod is bundled in RSS-Origin.RSSTexture.TopoRevamp.Configs.zip so you needn't to download it seperately.
 - [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools). This mod is bundled in RSS-Origin.RSSTexture.TopoRevamp.Configs.zip so you needn't to download it seperately.
@@ -139,7 +139,9 @@ This is a part of **_RSS-Origin RSSTexture&TopoRevamp_**, which replaces the ori
 
 **Note: Some people may not be clear about it, that KSP's atmosphere can only be spheroidal-shaped, so does scatterer. So in one word, this part of RSS-Origin will break gas planets' atmosphere and possibly scatterer (the game won't be broken), so use it at your own risk if you want to go deep into gas planets' atmosphere. This part is intended to get a more realistic look of gas planets outside their atmosphere, so I recommend to disable the ellipsoidal shape when you're going to enter the atmosphere of gas planets.**
 
-#### Dependencies and Compatibilities:
+#### Dependencies:
+It needs [RSS-Origin Core](https://github.com/CharonSSS/RSS-Origin/releases/tag/v1.2.1.0) and [RSS-Origin JSUNrings](https://github.com/CharonSSS/RSS-Origin/wiki/About-the-mod#rss-origin-jsunrings) to function normally
+#### Compatibilities:
 It **DOES NOT** compatible with KSRSS. Other than that is the same as RSS-Origin RSSTexture&TopoRevamp.
 #### Download & installation instruction:
 **CKAN is not provided, manually install only**
