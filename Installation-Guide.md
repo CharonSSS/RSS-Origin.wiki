@@ -112,7 +112,7 @@ If you can run RSS (or RSS+Principia) on your device, you can run this mod. But 
 ### Compatibilities:
 This mod is compatible with [Real Solar System](https://forum.kerbalspaceprogram.com/topic/177216-*), [RSS-Reborn](https://github.com/RSS-Reborn) and [KSRSS (KSRSS-Reborn)](https://gitlab.com/ksrss/KSRSS/-/tree/reborn). So the dependency is RSS, or RSS-Reborn, or KSRSS (KSRSS-Reborn).
 
-It is partially compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
+It is compatible with RSS-Rebron. Higher quality textures of Phobos, Ceres and Vesta from RSS-Reborn will overwrite the RSS-Origin's.
 
 Incompatibles:
 If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kopernicus textures of the gas planets by default, therefore you can't see the new textures for gas planets added by RSS-Origin RSSTexture&TopoRevamp. You can configure which texture you want to see in `GameData/RSSOrigin/RSSOriginSettings.cfg`
@@ -132,6 +132,24 @@ If you're using it with GGE/RVE2.0 or KSRSS, EVE cloud layers will cover the kop
 
 ### Hardward requirements
 It is the same as RSS-Textures.
+
+### _RSS-Origin GasPlanetsShapeCorrection_
+
+This is a part of **_RSS-Origin RSSTexture&TopoRevamp_**, which replaces the original regular spheroid shape of Jupiter, Saturn, Uranus and Neptune by a real, ellipsoidal shape, alongside with their textures reprojected to fit their oblateness. **There is a setting in RSSOriginSettings.cfg which allows you to choose which planet you want for a ellipsoidal shape.**
+
+**Note: Some people may not be clear about it, that KSP's atmosphere can only be spheroidal-shaped, so does scatterer. So in one word, this part of RSS-Origin will break gas planets' atmosphere and possibly scatterer (the game won't be broken), so use it at your own risk if you want to go deep into gas planets' atmosphere. This part is intended to get a more realistic look of gas planets outside their atmosphere, so I recommend to disable the ellipsoidal shape when you're going to enter the atmosphere of gas planets.**
+
+#### Dependencies and Compatibilities:
+Same as RSS-Origin RSSTexture&TopoRevamp.
+#### Download & installation instruction:
+**CKAN is not provided, manually install only**
+1. Go to the release page of this repository, download **"_RSS-Origin Core.zip_"**.
+2. Go to the release page of this repository, download **"_RSS-Origin GasPlanetsShapeCorrection.zip_"**.
+3. Unzip **"_RSS-Origin Core.zip_"**，put the folder "RSSOrigin" into your Gamedata.
+4. Unzip **"_RSS-Origin GasPlanetsShapeCorrection.zip_"**，put the folder "RSSOrigin" into your Gamedata.
+5. Launch your game.
+#### Hardward requirements
+Same as RSS-Origin RSSTexture&TopoRevamp.
 
 # For _RSS-Origin JSUNrings_
 
